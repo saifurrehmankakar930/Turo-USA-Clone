@@ -1,0 +1,24 @@
+{
+  "name": "turo-usa-clone",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saifurrehmankakar930/Turo-USA-Clone.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/saifurrehmankakar930/Turo-USA-Clone/issues"
+  },
+  "homepage": "https://github.com/saifurrehmankakar930/Turo-USA-Clone#readme",
+  "description": "",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.16",
+    "tailwindcss": "^4.1.16"
+  }
+}
